@@ -1,5 +1,5 @@
 # SALAM PRO MAX DATA HUB v1.7
-**Timestamp:** 2026-11-29 07:07:17 UTC / 2026-11-29 15:07:17 SGT (UTC+8) | **Spot Price:** $59,455.84 [BIN] | **OKX Spot:** $59,453.10 (spread 0.005% [OK])
+**Timestamp:** 2026-11-29 07:37:14 UTC / 2026-11-29 15:37:14 SGT (UTC+8) | **Spot Price:** $59,532.01 [BIN] | **OKX Spot:** $59,531.00 (spread 0.002% [OK])
 > ✅ **LIVE DATA — plans allowed** (state: FULL). Spot comes from Binance; futures flow is OKX's measured taker volume, not Binance's (this host is blocked). Live, not modelled: Binance Futures refuses this host, but OKX's rubik endpoint publishes real taker buy/sell per hour.
 
 ### AI EXECUTION PROTOCOL: SALAM PRO MAX v1.7 (3-VERDICT EDITION)
@@ -66,7 +66,7 @@ Start every response with a **3-VERDICT SUMMARY TABLE** covering all three syste
 *Never forecast. State what the rules permit, name the trigger that would change the answer, and stop. Jargon is allowed in 1-7 and never in 0.*
 
 ## 1. THE ANCHOR (Deep S/R Matrix)
-*   **Current Price:** $59,456 (1D SMA200 71,765)
+*   **Current Price:** $59,532 (1D SMA200 71,765)
 *   **Tactical Bands:**
     *   Upper: $59,881 - $61,446 (Conf: 10/10, POC+VAH/VAL+round-1k) [+$79M 50x Shorts]
     *   Lower: $54,625 - $55,635 (Conf: 3/10, round-1k)
@@ -80,17 +80,17 @@ Start every response with a **3-VERDICT SUMMARY TABLE** covering all three syste
 
 ## 2. THE FUEL (Liquidation Magnets) [ESTIMATED]
 *   **OI weighting (assumed):** 10x 8% / 25x 6% / 50x 4% / 100x 2% of open interest (= 20% in total; the rest assumed cross-margin or lower leverage)
-*   **Upper Shorts:** 10x $65,401 ($157.0M) / 25x $61,834 ($117.8M) / 50x $60,645 ($78.5M) / 100x $60,050 ($39.3M)
-*   **Lower Longs:** 10x $53,510 ($157.0M) / 25x $57,078 ($117.8M) / 50x $58,267 ($78.5M) / 100x $58,861 ($39.3M)
-    *Levels are exact leverage arithmetic. The $ per tier is OI $1,962.5M x the weights above, i.e. an assumed 20% of open interest across these four tiers (the rest assumed cross-margin or lower leverage) — not observed liquidation data. A tier is tagged as overlapping a level when it sits within 0.5% of it.*
-*   **Long/Short account ratio (4H):** 3.04 [OKX]
+*   **Upper Shorts:** 10x $65,485 ($157.3M) / 25x $61,913 ($118.0M) / 50x $60,723 ($78.7M) / 100x $60,127 ($39.3M)
+*   **Lower Longs:** 10x $53,579 ($157.3M) / 25x $57,151 ($118.0M) / 50x $58,341 ($78.7M) / 100x $58,937 ($39.3M)
+    *Levels are exact leverage arithmetic. The $ per tier is OI $1,966.6M x the weights above, i.e. an assumed 20% of open interest across these four tiers (the rest assumed cross-margin or lower leverage) — not observed liquidation data. A tier is tagged as overlapping a level when it sits within 0.5% of it.*
+*   **Long/Short account ratio (4H):** 3.05 [OKX]
 
 ## 3. THE TRUTH (Order Flow)
 *   **Price Change (closed 1H [BIN]):** 1H: -0.18% | 4H: +0.20% | 24H: -0.47%
 *   **CVD (Spot [BIN] / Perp [OKX-RUBIK]):** 1H: 98.8 / 13.1 | 4H: 216.9 / 694.6 | 24H: 27.6 / 548.2
-*   **Open Interest:** 33,008 BTC [OKX] | 4H Change: 0.80% | 24H Change: 1.89%
+*   **Open Interest:** 33,034 BTC [OKX] | 4H Change: 0.64% | 24H Change: 1.32%
 *   **Derivatives source:** [OKX fallback] Binance Futures answers HTTP 451 and Bybit HTTP 403 from this host. OI, funding and L/S are OKX's BTC-USDT swap; the funding percentile uses its last 100 readings (~33 days), not 90.
-*   **Funding:** 0.0007% per 8H [OKX] | percentile (100 pts): 21
+*   **Funding:** 0.0009% per 8H [OKX] | percentile (100 pts): 21
 *   **ATR 1H:** 254 (Rail B stop distance = 1.5 x this = 380)
 
 ## 4. THE TRIGGER
