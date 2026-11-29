@@ -12,9 +12,9 @@
  "deriv_src": "OKX",
  "price_src": "TICKER",
  "spot_check": {
-  "bin_price": 59532.01,
-  "okx_price": 59531.0,
-  "spread_pct": 0.0017,
+  "bin_price": 59341.23,
+  "okx_price": 59344.1,
+  "spread_pct": 0.0048,
   "ok": true
  },
  "oi_src": "OKX",
@@ -22,7 +22,7 @@
  "fund_src": "OKX",
  "fund_hist_src": "OKX",
  "lsr_src": "OKX",
- "price": 59532.01,
+ "price": 59341.23,
  "atr1d": 2883.373273459042,
  "sma200": 71765.34084999998,
  "vp30": {
@@ -317,7 +317,7 @@
    0.0,
    0.0,
    3681.14203,
-   7040.34753,
+   8930.25792,
    5681.56613,
    0.0,
    0.0,
@@ -330,7 +330,7 @@
    6852.97215,
    2754.79293,
    0.0,
-   4870.65422,
+   2663.64875,
    0.0,
    6991.96996,
    2747.84164,
@@ -415,18 +415,18 @@
    62125.19675,
    62207.67225
   ],
-  "peak": 7040.34753,
+  "peak": 8930.25792,
   "bars": 30
  },
  "hvn7": {
-  "above": 60282.33216666667,
-  "below": 59430.34583333333
+  "above": 59430.34583333333,
+  "below": null
  },
- "atr1h": 253.5145482261067,
+ "atr1h": 257.39785930740186,
  "px_chg": {
-  "1h": -0.17914685610948,
-  "4h": 0.19894861184985846,
-  "24h": -0.46718593695685984
+  "1h": -0.14960461637101297,
+  "4h": 0.14856720933305034,
+  "24h": -0.7535766813745126
  },
  "macro_res": [
   {
@@ -498,7 +498,7 @@
   ],
   "liq": [
    "Shorts",
-   78.66415233866958,
+   78.2383853522704,
    50
   ]
  },
@@ -509,7 +509,7 @@
   "center": 58935.604999999996,
   "liq": [
    "Longs",
-   39.33207616933479,
+   39.1191926761352,
    100
   ]
  },
@@ -556,7 +556,7 @@
    ],
    "liq": [
     "Shorts",
-    78.66415233866958,
+    78.2383853522704,
     50
    ]
   },
@@ -605,7 +605,7 @@
   {
    "low": 65049.07967714467,
    "high": 66636.60032285533,
-   "touches": 10,
+   "touches": 9,
    "center": 65842.84
   },
   {
@@ -753,25 +753,25 @@
   "at": null
  },
  "cvd_spot": {
-  "1h": 98.82524999999987,
-  "4h": 216.9204899999999,
-  "24h": 27.618419999999816
+  "1h": -31.801950000000005,
+  "4h": 174.41428999999988,
+  "24h": 10.686949999999854
  },
  "cvd_perp": {
-  "1h": 13.081699999999955,
-  "4h": 694.6345,
-  "24h": 548.239799999999
+  "1h": 116.97250000000008,
+  "4h": 878.3762,
+  "24h": 800.0563999999994
  },
  "perp_src": "OKX-RUBIK",
  "spot_cvd_ok": true,
  "perp_cvd_ok": true,
  "perp_dump": null,
- "oi_btc": 33034.39290000017,
+ "oi_btc": 32961.225000000166,
  "oi_4h_chg": 0.6375499858467748,
  "oi_24h_chg": 1.3199497213536304,
- "funding": 0.00086217198868,
- "funding_pct90": 21.0,
- "ls_ratio": 3.0480684033315613,
+ "funding": 0.0008282297376400001,
+ "funding_pct90": 22.0,
+ "ls_ratio": 3.0516014234875444,
  "etf": {
   "latest_date": "27 Nov 2026",
   "one_day_m": -389.0,
@@ -782,49 +782,49 @@
   "five_day_days": 5,
   "twenty_day_m": -6423.299999999999
  },
- "oi_usd_m": 1966.6038084667393,
+ "oi_usd_m": 1955.95963380676,
  "liq_upper": [
   {
    "lev": 10,
-   "price": 65485.21100000001,
-   "usd_m": 157.32830467733916
+   "price": 65275.35300000001,
+   "usd_m": 156.4767707045408
   },
   {
    "lev": 25,
-   "price": 61913.290400000005,
-   "usd_m": 117.99622850800435
+   "price": 61714.8792,
+   "usd_m": 117.3575780284056
   },
   {
    "lev": 50,
-   "price": 60722.650200000004,
-   "usd_m": 78.66415233866958
+   "price": 60528.0546,
+   "usd_m": 78.2383853522704
   },
   {
    "lev": 100,
-   "price": 60127.3301,
-   "usd_m": 39.33207616933479
+   "price": 59934.64230000001,
+   "usd_m": 39.1191926761352
   }
  ],
  "liq_lower": [
   {
    "lev": 10,
-   "price": 53578.809,
-   "usd_m": 157.32830467733916
+   "price": 53407.107,
+   "usd_m": 156.4767707045408
   },
   {
    "lev": 25,
-   "price": 57150.7296,
-   "usd_m": 117.99622850800435
+   "price": 56967.5808,
+   "usd_m": 117.3575780284056
   },
   {
    "lev": 50,
-   "price": 58341.3698,
-   "usd_m": 78.66415233866958
+   "price": 58154.4054,
+   "usd_m": 78.2383853522704
   },
   {
    "lev": 100,
-   "price": 58936.689900000005,
-   "usd_m": 39.33207616933479
+   "price": 58747.8177,
+   "usd_m": 39.1191926761352
   }
  ],
  "sleeve1": {
@@ -834,18 +834,18 @@
   "weight_pct": 80,
   "bars_analyzed": 999,
   "last_closed_bar": {
-   "open_utc": "2026-11-29 00:00Z",
-   "close_utc": "2026-11-29 04:00Z",
-   "close_sgt": "2026-11-29 12:00 SGT"
+   "open_utc": "2026-11-29 04:00Z",
+   "close_utc": "2026-11-29 08:00Z",
+   "close_sgt": "2026-11-29 16:00 SGT"
   },
   "indicators": {
-   "close_price": 59293.03,
+   "close_price": 59381.12,
    "macro_120d_ema": 72874.9976074786,
-   "rolling_15d_vwap": 61682.47242267282,
-   "vwap_slope_12bar": -1084.6708558782557,
-   "atr_14": 892.2784946339298,
-   "upper_buffer_price": 62128.61166998978,
-   "lower_buffer_price": 61236.33317535586
+   "rolling_15d_vwap": 61622.12580991881,
+   "vwap_slope_12bar": -1104.4963632085564,
+   "atr_14": 855.9593164457923,
+   "upper_buffer_price": 62050.10546814171,
+   "lower_buffer_price": 61194.14615169592
   },
   "conditions": {
    "above_macro_shield": false,
@@ -857,11 +857,11 @@
   "readiness": {
    "gates_passed": 0,
    "gates_total": 3,
-   "shield_dist_pct": -18.64,
-   "upper_buf_dist_pct": -4.56,
-   "lower_buf_dist_pct": -3.17,
+   "shield_dist_pct": -18.52,
+   "upper_buf_dist_pct": -4.3,
+   "lower_buf_dist_pct": -2.96,
    "price_hurdle": 72875.0,
-   "rally_to_hurdle_pct": 22.91
+   "rally_to_hurdle_pct": 22.72
   },
   "state": {
    "raw_signal": -1,
@@ -873,13 +873,13 @@
     "type": "SELL",
     "time_utc": "2026-10-13 04:00Z",
     "price": 83331.16,
-    "bars_ago": 281,
-    "days_ago": 47.0
+    "bars_ago": 282,
+    "days_ago": 47.2
    },
-   "exposure_pct": 35.9,
+   "exposure_pct": 35.8,
    "if_flat": "HOLD USDT (wait for BUY +1)",
    "if_long": "SELL BTC at next bar open",
-   "reference_3x_atr_sl": 56616.19451609821
+   "reference_3x_atr_sl": 56813.24205066262
   }
  },
  "sleeve2": {
@@ -946,29 +946,29 @@
  "macro_weather": {
   "regime": "HEADWIND",
   "above_sma200": false,
-  "sma200_dist_pct": -17.05,
+  "sma200_dist_pct": -17.31,
   "etf_5d_m": -2312.3,
   "etf_1d_m": -389.0,
-  "funding_pct90": 21.0,
+  "funding_pct90": 22.0,
   "crowded_long": false,
-  "summary": "Price -17.1% vs 200D SMA \u00b7 5D ETF -2,312.3M \u00b7 Funding pctile 21"
+  "summary": "Price -17.3% vs 200D SMA \u00b7 5D ETF -2,312.3M \u00b7 Funding pctile 22"
  },
  "rail_b_sizing": {
   "ref_entry": 55634.59,
   "ref_source": "Tactical Floor High",
-  "atr1h": 253.51,
-  "stop_dist": 380.27,
-  "stop_price": 55254.32,
-  "stop_pct": 0.684,
-  "implied_port_pct": 109.73,
+  "atr1h": 257.4,
+  "stop_dist": 386.1,
+  "stop_price": 55248.49,
+  "stop_pct": 0.694,
+  "implied_port_pct": 108.07,
   "cap_port_pct_50_50": 15.0,
   "cap_port_pct_100_usdt": 30.0,
-  "required_usdt_share_pct": 365.8,
+  "required_usdt_share_pct": 360.2,
   "vetoed_at_50_50": true,
   "vetoed_at_100_usdt": true
  },
- "generated_at_utc": "2026-11-29T07:37:14Z",
- "generated_at_sgt": "2026-11-29T15:37:14+08:00",
+ "generated_at_utc": "2026-11-29T08:07:20Z",
+ "generated_at_sgt": "2026-11-29T16:07:20+08:00",
  "manual": null,
  "manual_ok": false,
  "manual_at": null,
