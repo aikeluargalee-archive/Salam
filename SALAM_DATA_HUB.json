@@ -12,8 +12,8 @@
  "deriv_src": "OKX",
  "price_src": "TICKER",
  "spot_check": {
-  "bin_price": 58926.2,
-  "okx_price": 58926.8,
+  "bin_price": 59713.13,
+  "okx_price": 59713.7,
   "spread_pct": 0.001,
   "ok": true
  },
@@ -22,7 +22,7 @@
  "fund_src": "OKX",
  "fund_hist_src": "OKX",
  "lsr_src": "OKX",
- "price": 58926.2,
+ "price": 59713.13,
  "atr1d": 2883.373273459042,
  "sma200": 71765.34084999998,
  "vp30": {
@@ -419,8 +419,8 @@
   "bars": 30
  },
  "hvn7": {
-  "above": 59430.34583333333,
-  "below": null
+  "above": 60282.33216666667,
+  "below": 59430.34583333333
  },
  "atr1h": 360.389073994662,
  "px_chg": {
@@ -429,13 +429,6 @@
   "24h": -0.40819621929936156
  },
  "macro_res": [
-  {
-   "low": 59130.91,
-   "high": 59130.91,
-   "center": 59130.91,
-   "touches": 1,
-   "liq": null
-  },
   {
    "low": 60000.0,
    "high": 60000.0,
@@ -450,22 +443,36 @@
    "touches": 2,
    "liq": [
     "Shorts",
-    117.53511977221133,
+    77.97706628542689,
+    50
+   ]
+  },
+  {
+   "low": 61824.97,
+   "high": 62742.47,
+   "center": 62337.948749999996,
+   "touches": 8,
+   "liq": [
+    "Shorts",
+    116.96559942814034,
     25
    ]
   }
  ],
  "macro_sup": [
   {
+   "low": 59130.91,
+   "high": 59130.91,
+   "center": 59130.91,
+   "touches": 1,
+   "liq": null
+  },
+  {
    "low": 57300.38,
    "high": 58115.01,
    "center": 57738.52666666667,
    "touches": 3,
-   "liq": [
-    "Longs",
-    78.35674651480755,
-    50
-   ]
+   "liq": null
   },
   {
    "low": 55130.0,
@@ -476,41 +483,43 @@
   }
  ],
  "sup_band": {
-  "low": 54625.40967714467,
-  "high": 55634.59032285533,
-  "touches": 1,
-  "center": 55130.0,
-  "score": 3,
-  "why": [
-   "round-1k"
-  ],
-  "liq": null
- },
- "res_band": {
-  "low": 59083.40967714467,
-  "high": 60419.59032285533,
-  "touches": 3,
-  "center": 59751.5,
-  "score": 10,
-  "why": [
-   "POC",
-   "VAH/VAL",
-   "round-1k"
-  ],
-  "liq": [
-   "Shorts",
-   39.17837325740378,
-   100
-  ]
- },
- "inside_band": {
   "low": 57610.41967714467,
   "high": 59004.69032285533,
   "touches": 5,
   "center": 58307.555,
+  "score": 3,
+  "why": [
+   "round-1k"
+  ],
   "liq": [
    "Longs",
-   39.17837325740378,
+   77.97706628542689,
+   50
+  ]
+ },
+ "res_band": {
+  "low": 60491.40967714467,
+  "high": 62049.15032285533,
+  "touches": 5,
+  "center": 61270.28,
+  "score": 3,
+  "why": [
+   "round-1k"
+  ],
+  "liq": [
+   "Shorts",
+   77.97706628542689,
+   50
+  ]
+ },
+ "inside_band": {
+  "low": 59083.40967714467,
+  "high": 60419.59032285533,
+  "touches": 3,
+  "center": 59751.5,
+  "liq": [
+   "Shorts",
+   38.98853314271344,
    100
   ]
  },
@@ -519,12 +528,7 @@
    "low": 54625.40967714467,
    "high": 55634.59032285533,
    "touches": 1,
-   "center": 55130.0,
-   "score": 3,
-   "why": [
-    "round-1k"
-   ],
-   "liq": null
+   "center": 55130.0
   },
   {
    "low": 56795.78967714467,
@@ -533,27 +537,25 @@
    "center": 57550.285
   },
   {
+   "low": 57610.41967714467,
+   "high": 59004.69032285533,
+   "touches": 5,
+   "center": 58307.555,
+   "score": 3,
+   "why": [
+    "round-1k"
+   ],
+   "liq": [
+    "Longs",
+    77.97706628542689,
+    50
+   ]
+  },
+  {
    "low": 58263.91967714467,
    "high": 59607.290322855326,
    "touches": 6,
    "center": 58935.604999999996
-  },
-  {
-   "low": 59083.40967714467,
-   "high": 60419.59032285533,
-   "touches": 3,
-   "center": 59751.5,
-   "score": 10,
-   "why": [
-    "POC",
-    "VAH/VAL",
-    "round-1k"
-   ],
-   "liq": [
-    "Shorts",
-    39.17837325740378,
-    100
-   ]
   },
   {
    "low": 59881.40967714467,
@@ -565,7 +567,16 @@
    "low": 60491.40967714467,
    "high": 62049.15032285533,
    "touches": 5,
-   "center": 61270.28
+   "center": 61270.28,
+   "score": 3,
+   "why": [
+    "round-1k"
+   ],
+   "liq": [
+    "Shorts",
+    77.97706628542689,
+    50
+   ]
   },
   {
    "low": 61117.78967714467,
@@ -767,12 +778,12 @@
  "spot_cvd_ok": true,
  "perp_cvd_ok": true,
  "perp_dump": null,
- "oi_btc": 33243.59390000015,
- "oi_4h_chg": -0.0640489508461517,
- "oi_24h_chg": 1.231969840493763,
- "funding": -8.68080039e-05,
- "funding_pct90": 17.0,
- "ls_ratio": 2.996242927864215,
+ "oi_btc": 32646.53280000014,
+ "oi_4h_chg": 1.3909991926797538,
+ "oi_24h_chg": 1.2906482077223114,
+ "funding": 0.00139076336478,
+ "funding_pct90": 24.0,
+ "ls_ratio": 3.123807285546416,
  "etf": {
   "latest_date": "27 Nov 2026",
   "one_day_m": -389.0,
@@ -783,49 +794,49 @@
   "five_day_days": 5,
   "twenty_day_m": -6423.299999999999
  },
- "oi_usd_m": 1958.9186628701889,
+ "oi_usd_m": 1949.4266571356723,
  "liq_upper": [
   {
    "lev": 10,
-   "price": 64818.82,
-   "usd_m": 156.7134930296151
+   "price": 65684.443,
+   "usd_m": 155.95413257085377
   },
   {
    "lev": 25,
-   "price": 61283.248,
-   "usd_m": 117.53511977221133
+   "price": 62101.6552,
+   "usd_m": 116.96559942814034
   },
   {
    "lev": 50,
-   "price": 60104.723999999995,
-   "usd_m": 78.35674651480755
+   "price": 60907.3926,
+   "usd_m": 77.97706628542689
   },
   {
    "lev": 100,
-   "price": 59515.462,
-   "usd_m": 39.17837325740378
+   "price": 60310.2613,
+   "usd_m": 38.98853314271344
   }
  ],
  "liq_lower": [
   {
    "lev": 10,
-   "price": 53033.58,
-   "usd_m": 156.7134930296151
+   "price": 53741.816999999995,
+   "usd_m": 155.95413257085377
   },
   {
    "lev": 25,
-   "price": 56569.151999999995,
-   "usd_m": 117.53511977221133
+   "price": 57324.604799999994,
+   "usd_m": 116.96559942814034
   },
   {
    "lev": 50,
-   "price": 57747.676,
-   "usd_m": 78.35674651480755
+   "price": 58518.867399999996,
+   "usd_m": 77.97706628542689
   },
   {
    "lev": 100,
-   "price": 58336.937999999995,
-   "usd_m": 39.17837325740378
+   "price": 59115.9987,
+   "usd_m": 38.98853314271344
   }
  ],
  "sleeve1": {
@@ -947,29 +958,29 @@
  "macro_weather": {
   "regime": "HEADWIND",
   "above_sma200": false,
-  "sma200_dist_pct": -17.89,
+  "sma200_dist_pct": -16.79,
   "etf_5d_m": -2312.3,
   "etf_1d_m": -389.0,
-  "funding_pct90": 17.0,
+  "funding_pct90": 24.0,
   "crowded_long": false,
-  "summary": "Price -17.9% vs 200D SMA \u00b7 5D ETF -2,312.3M \u00b7 Funding pctile 17"
+  "summary": "Price -16.8% vs 200D SMA \u00b7 5D ETF -2,312.3M \u00b7 Funding pctile 24"
  },
  "rail_b_sizing": {
-  "ref_entry": 55634.59,
+  "ref_entry": 59004.69,
   "ref_source": "Tactical Floor High",
   "atr1h": 360.39,
   "stop_dist": 540.58,
-  "stop_price": 55094.01,
-  "stop_pct": 0.972,
-  "implied_port_pct": 77.19,
+  "stop_price": 58464.11,
+  "stop_pct": 0.916,
+  "implied_port_pct": 81.86,
   "cap_port_pct_50_50": 15.0,
   "cap_port_pct_100_usdt": 30.0,
-  "required_usdt_share_pct": 257.3,
+  "required_usdt_share_pct": 272.9,
   "vetoed_at_50_50": true,
   "vetoed_at_100_usdt": true
  },
- "generated_at_utc": "2026-11-29T13:07:14Z",
- "generated_at_sgt": "2026-11-29T21:07:14+08:00",
+ "generated_at_utc": "2026-11-29T13:37:15Z",
+ "generated_at_sgt": "2026-11-29T21:37:15+08:00",
  "manual": null,
  "manual_ok": false,
  "manual_at": null,
