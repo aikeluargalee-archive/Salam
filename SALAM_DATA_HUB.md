@@ -1,5 +1,5 @@
 # SALAM PRO MAX DATA HUB v1.7
-**Timestamp:** 2026-11-29 06:07:14 UTC / 2026-11-29 14:07:14 SGT (UTC+8) | **Spot Price:** $59,588.00 [BIN] | **OKX Spot:** $59,580.10 (spread 0.013% [OK])
+**Timestamp:** 2026-11-29 06:37:14 UTC / 2026-11-29 14:37:14 SGT (UTC+8) | **Spot Price:** $59,540.01 [BIN] | **OKX Spot:** $59,543.50 (spread 0.006% [OK])
 > ✅ **LIVE DATA — plans allowed** (state: FULL). Spot comes from Binance; futures flow is OKX's measured taker volume, not Binance's (this host is blocked). Live, not modelled: Binance Futures refuses this host, but OKX's rubik endpoint publishes real taker buy/sell per hour.
 
 ### AI EXECUTION PROTOCOL: SALAM PRO MAX v1.7 (3-VERDICT EDITION)
@@ -66,13 +66,13 @@ Start every response with a **3-VERDICT SUMMARY TABLE** covering all three syste
 *Never forecast. State what the rules permit, name the trigger that would change the answer, and stop. Jargon is allowed in 1-7 and never in 0.*
 
 ## 1. THE ANCHOR (Deep S/R Matrix)
-*   **Current Price:** $59,588 (1D SMA200 71,765)
+*   **Current Price:** $59,540 (1D SMA200 71,765)
 *   **Tactical Bands:**
-    *   Upper: $59,881 - $61,446 (Conf: 10/10, POC+VAH/VAL+round-1k) [+$78M 50x Shorts]
+    *   Upper: $59,881 - $61,446 (Conf: 10/10, POC+VAH/VAL+round-1k) [+$79M 50x Shorts]
     *   Lower: $54,625 - $55,635 (Conf: 3/10, round-1k)
     *   Price is inside $58,264 - $59,607 [+$39M 100x Longs]
 *   **Macro S/R (Nearest 3):**
-    *   Resistance: $60,000 (1x), $61,031 (2x) [+$78M 50x Shorts], $62,338 (8x)
+    *   Resistance: $60,000 (1x), $61,031 (2x) [+$79M 50x Shorts], $62,338 (8x)
     *   Support: $59,131 (1x), $57,739 (3x), $55,130 (1x)
 *   **Volume Nodes (7D):** VAH: 62,169 | POC: 60,282 | VAL: 60,221 | Nearest HVN: $59,430 below · $60,282 above
 *   **Volume Profile (MTF):** 30D VAH 81,196 · POC 77,503 · VAL 60,343
@@ -80,17 +80,17 @@ Start every response with a **3-VERDICT SUMMARY TABLE** covering all three syste
 
 ## 2. THE FUEL (Liquidation Magnets) [ESTIMATED]
 *   **OI weighting (assumed):** 10x 8% / 25x 6% / 50x 4% / 100x 2% of open interest (= 20% in total; the rest assumed cross-margin or lower leverage)
-*   **Upper Shorts:** 10x $65,547 ($157.0M) / 25x $61,972 ($117.7M) / 50x $60,780 ($78.5M) / 100x $60,184 ($39.2M)
-*   **Lower Longs:** 10x $53,629 ($157.0M) / 25x $57,204 ($117.7M) / 50x $58,396 ($78.5M) / 100x $58,992 ($39.2M)
-    *Levels are exact leverage arithmetic. The $ per tier is OI $1,962.1M x the weights above, i.e. an assumed 20% of open interest across these four tiers (the rest assumed cross-margin or lower leverage) — not observed liquidation data. A tier is tagged as overlapping a level when it sits within 0.5% of it.*
-*   **Long/Short account ratio (4H):** 3.06 [OKX]
+*   **Upper Shorts:** 10x $65,494 ($157.2M) / 25x $61,922 ($117.9M) / 50x $60,731 ($78.6M) / 100x $60,135 ($39.3M)
+*   **Lower Longs:** 10x $53,586 ($157.2M) / 25x $57,158 ($117.9M) / 50x $58,349 ($78.6M) / 100x $58,945 ($39.3M)
+    *Levels are exact leverage arithmetic. The $ per tier is OI $1,964.9M x the weights above, i.e. an assumed 20% of open interest across these four tiers (the rest assumed cross-margin or lower leverage) — not observed liquidation data. A tier is tagged as overlapping a level when it sits within 0.5% of it.*
+*   **Long/Short account ratio (4H):** 3.04 [OKX]
 
 ## 3. THE TRUTH (Order Flow)
 *   **Price Change (closed 1H [BIN]):** 1H: +0.41% | 4H: +0.56% | 24H: -0.27%
 *   **CVD (Spot [BIN] / Perp [OKX-RUBIK]):** 1H: 114.3 / 709.5 | 4H: 151.6 / 696.7 | 24H: -72.7 / 827.9
-*   **Open Interest:** 32,928 BTC [OKX] | 4H Change: 0.80% | 24H Change: 1.89%
+*   **Open Interest:** 33,001 BTC [OKX] | 4H Change: 0.80% | 24H Change: 1.89%
 *   **Derivatives source:** [OKX fallback] Binance Futures answers HTTP 451 and Bybit HTTP 403 from this host. OI, funding and L/S are OKX's BTC-USDT swap; the funding percentile uses its last 100 readings (~33 days), not 90.
-*   **Funding:** 0.0008% per 8H [OKX] | percentile (100 pts): 21
+*   **Funding:** 0.0006% per 8H [OKX] | percentile (100 pts): 21
 *   **ATR 1H:** 260 (Rail B stop distance = 1.5 x this = 390)
 
 ## 4. THE TRIGGER
