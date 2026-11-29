@@ -1,5 +1,5 @@
 # SALAM PRO MAX DATA HUB v1.7
-**Timestamp:** 2026-11-29 01:07:13 UTC / 2026-11-29 09:07:13 SGT (UTC+8) | **Spot Price:** $59,213.75 [BIN] | **OKX Spot:** $59,219.80 (spread 0.010% [OK])
+**Timestamp:** 2026-11-29 01:37:14 UTC / 2026-11-29 09:37:14 SGT (UTC+8) | **Spot Price:** $59,183.04 [BIN] | **OKX Spot:** $59,180.10 (spread 0.005% [OK])
 > ✅ **LIVE DATA — plans allowed** (state: FULL). Spot comes from Binance; futures flow is OKX's measured taker volume, not Binance's (this host is blocked). Live, not modelled: Binance Futures refuses this host, but OKX's rubik endpoint publishes real taker buy/sell per hour.
 
 ### AI EXECUTION PROTOCOL: SALAM PRO MAX v1.7 (3-VERDICT EDITION)
@@ -66,31 +66,31 @@ Start every response with a **3-VERDICT SUMMARY TABLE** covering all three syste
 *Never forecast. State what the rules permit, name the trigger that would change the answer, and stop. Jargon is allowed in 1-7 and never in 0.*
 
 ## 1. THE ANCHOR (Deep S/R Matrix)
-*   **Current Price:** $59,214 (1D SMA200 71,765)
+*   **Current Price:** $59,183 (1D SMA200 71,765)
 *   **Tactical Bands:**
     *   Upper: $59,881 - $61,446 (Conf: 10/10, POC+VAH/VAL+round-1k) [+$77M 50x Shorts]
     *   Lower: $54,625 - $55,635 (Conf: 3/10, round-1k)
     *   Price is inside $58,264 - $59,607 [+$39M 100x Longs]
 *   **Macro S/R (Nearest 3):**
     *   Resistance: $60,000 (1x), $61,031 (2x), $62,338 (8x)
-    *   Support: $57,739 (3x), $55,130 (1x)
+    *   Support: $57,739 (3x) [+$77M 50x Longs], $55,130 (1x)
 *   **Volume Nodes (7D):** VAH: 62,169 | POC: 60,282 | VAL: 60,221 | Nearest HVN: $59,430 above
 *   **Volume Profile (MTF):** 30D VAH 81,196 · POC 77,503 · VAL 60,343
     *   4H (last 30 bars): VAH 62,249 · POC 60,476 · VAL 59,445
 
 ## 2. THE FUEL (Liquidation Magnets) [ESTIMATED]
 *   **OI weighting (assumed):** 10x 8% / 25x 6% / 50x 4% / 100x 2% of open interest (= 20% in total; the rest assumed cross-margin or lower leverage)
-*   **Upper Shorts:** 10x $65,135 ($154.0M) / 25x $61,582 ($115.5M) / 50x $60,398 ($77.0M) / 100x $59,806 ($38.5M)
-*   **Lower Longs:** 10x $53,292 ($154.0M) / 25x $56,845 ($115.5M) / 50x $58,029 ($77.0M) / 100x $58,622 ($38.5M)
-    *Levels are exact leverage arithmetic. The $ per tier is OI $1,925.0M x the weights above, i.e. an assumed 20% of open interest across these four tiers (the rest assumed cross-margin or lower leverage) — not observed liquidation data. A tier is tagged as overlapping a level when it sits within 0.5% of it.*
-*   **Long/Short account ratio (4H):** 3.00 [OKX]
+*   **Upper Shorts:** 10x $65,101 ($154.9M) / 25x $61,550 ($116.2M) / 50x $60,367 ($77.5M) / 100x $59,775 ($38.7M)
+*   **Lower Longs:** 10x $53,265 ($154.9M) / 25x $56,816 ($116.2M) / 50x $57,999 ($77.5M) / 100x $58,591 ($38.7M)
+    *Levels are exact leverage arithmetic. The $ per tier is OI $1,936.5M x the weights above, i.e. an assumed 20% of open interest across these four tiers (the rest assumed cross-margin or lower leverage) — not observed liquidation data. A tier is tagged as overlapping a level when it sits within 0.5% of it.*
+*   **Long/Short account ratio (4H):** 2.99 [OKX]
 
 ## 3. THE TRUTH (Order Flow)
 *   **Price Change (closed 1H [BIN]):** 1H: -0.22% | 4H: -0.12% | 24H: -1.09%
 *   **CVD (Spot [BIN] / Perp [OKX-RUBIK]):** 1H: -12.2 / 55.9 | 4H: -55.1 / 377.7 | 24H: -178.2 / -720.3
-*   **Open Interest:** 32,510 BTC [OKX] | 4H Change: -0.09% | 24H Change: 0.16%
+*   **Open Interest:** 32,720 BTC [OKX] | 4H Change: 0.00% | 24H Change: 0.52%
 *   **Derivatives source:** [OKX fallback] Binance Futures answers HTTP 451 and Bybit HTTP 403 from this host. OI, funding and L/S are OKX's BTC-USDT swap; the funding percentile uses its last 100 readings (~33 days), not 90.
-*   **Funding:** 0.0046% per 8H [OKX] | percentile (100 pts): 45
+*   **Funding:** 0.0044% per 8H [OKX] | percentile (100 pts): 43
 *   **ATR 1H:** 292 (Rail B stop distance = 1.5 x this = 438)
 
 ## 4. THE TRIGGER
@@ -98,8 +98,8 @@ Start every response with a **3-VERDICT SUMMARY TABLE** covering all three syste
 
 ## 5. MACRO VETO INPUTS
 *   **ETF Net Flow:** 1D: $-389.0M (27 Nov 2026, settled) | 5D: $-2,312.3M
-*   **Funding percentile:** 45 of the last 100 readings (~33 days, OKX)
-*   **Macro Weather (Veto Summary, never a trigger):** HEADWIND (Price -17.5% vs 200D SMA · 5D ETF -2,312.3M · Funding pctile 45)
+*   **Funding percentile:** 43 of the last 100 readings (~33 days, OKX)
+*   **Macro Weather (Veto Summary, never a trigger):** HEADWIND (Price -17.5% vs 200D SMA · 5D ETF -2,312.3M · Funding pctile 43)
 
 ## 6. PROJECT F — SLEEVE #1 (4H Rolling VWAP Shield · 80% Weight)
 *   **Strategy:** `tier1_5_vwap_shield` (Spot BTC/USDT, zero leverage, 4H closed bars)
