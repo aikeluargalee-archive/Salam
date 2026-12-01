@@ -1,5 +1,5 @@
 # SALAM PRO MAX DATA HUB v1.7
-**Timestamp:** 2026-12-01 03:37:15 UTC / 2026-12-01 11:37:15 SGT (UTC+8) | **Spot Price:** $60,469.81 [BIN] | **OKX Spot:** $60,469.60 (spread 0.000% [OK])
+**Timestamp:** 2026-12-01 04:07:15 UTC / 2026-12-01 12:07:15 SGT (UTC+8) | **Spot Price:** $60,584.86 [BIN] | **OKX Spot:** $60,582.30 (spread 0.004% [OK])
 > ✅ **LIVE DATA — plans allowed** (state: FULL). Spot comes from Binance; futures flow is OKX's measured taker volume, not Binance's (this host is blocked). Live, not modelled: Binance Futures refuses this host, but OKX's rubik endpoint publishes real taker buy/sell per hour.
 
 ### AI EXECUTION PROTOCOL: SALAM PRO MAX v1.7 (3-VERDICT EDITION)
@@ -47,7 +47,7 @@ Start every response with a **3-VERDICT SUMMARY TABLE** covering all three syste
 *   **Risk per trade = 0.75% of total portfolio value.** Position size = (portfolio x 0.75%) / (entry - stop).
 *   **If that size exceeds 30% of the USDT inventory, SKIP** — and report the conflict: "risk budget asks X BTC, the cap allows Y BTC, so this rail is vetoed." Do not silently resize; do not drop the rule.
 *   **Rail A invalidation = a DAILY close above (band high + 1 x ATR 1H).** Print the number. A 1H close is noise, not invalidation.
-*   **Pre-Computed Sizing Check (at Tactical Floor High $59,605):** 1.5x ATR stop = $882 (1.48%, stop $58,723) -> 0.75% risk requires **50.7%** of total portfolio. At 50/50 BTC/USDT (cap 15.0% of portfolio): **VETOED — EXCEEDS 30% USDT CAP**; at 100% USDT (cap 30.0%): **VETOED — EXCEEDS 30% USDT CAP**.
+*   **Pre-Computed Sizing Check (at Tactical Floor High $59,605):** 1.5x ATR stop = $864 (1.45%, stop $58,741) -> 0.75% risk requires **51.7%** of total portfolio. At 50/50 BTC/USDT (cap 15.0% of portfolio): **VETOED — EXCEEDS 30% USDT CAP**; at 100% USDT (cap 30.0%): **VETOED — EXCEEDS 30% USDT CAP**.
 
 **Execution Rules:**
 *   **Rail B (USDT -> BTC):** a BULLISH or MACRO BULLISH sweep into a Major Support that overlaps a Lower Long tier, confirmed by positive Spot CVD -> enter on the reclaim. Stop from the arithmetic. Target = the next MEASURED level above, named; if none exists in this packet, write "no target".
@@ -66,49 +66,49 @@ Start every response with a **3-VERDICT SUMMARY TABLE** covering all three syste
 *Never forecast. State what the rules permit, name the trigger that would change the answer, and stop. Jargon is allowed in 1-7 and never in 0.*
 
 ## 1. THE ANCHOR (Deep S/R Matrix)
-*   **Current Price:** $60,470 (1D SMA200 71,561)
+*   **Current Price:** $60,585 (1D SMA200 71,561)
 *   **Tactical Bands:**
     *   Upper: $61,747 - $63,304 (Conf: 3/10, round-1k) [+$122M 25x Shorts]
-    *   Lower: $58,267 - $59,605 (Conf: 10/10, POC+VAH/VAL+round-1k) [+$81M 50x Longs]
+    *   Lower: $58,267 - $59,605 (Conf: 10/10, POC+VAH/VAL+round-1k) [+$82M 50x Longs]
     *   Price is inside $59,884 - $61,443 [+$41M 100x Shorts]
 *   **Macro S/R (Nearest 3):**
     *   Resistance: $61,031 (2x) [+$41M 100x Shorts], $62,328 (9x), $63,065 (2x) [+$122M 25x Shorts]
     *   Support: $60,000 (1x), $59,131 (1x), $57,739 (3x)
 *   **Volume Nodes (7D):** VAH: 60,269 | POC: 59,404 | VAL: 59,362 | Nearest HVN: $59,404 below
 *   **Volume Profile (MTF):** 30D VAH 69,466 · POC 59,692 · VAL 58,605
-    *   4H (last 30 bars): VAH 60,717 · POC 59,076 · VAL 59,040
+    *   4H (last 30 bars): VAH 62,249 · POC 60,170 · VAL 59,405
 
 ## 2. THE FUEL (Liquidation Magnets) [ESTIMATED]
 *   **OI weighting (assumed):** 10x 8% / 25x 6% / 50x 4% / 100x 2% of open interest (= 20% in total; the rest assumed cross-margin or lower leverage)
-*   **Upper Shorts:** 10x $66,517 ($162.2M) / 25x $62,889 ($121.7M) / 50x $61,679 ($81.1M) / 100x $61,075 ($40.6M)
-*   **Lower Longs:** 10x $54,423 ($162.2M) / 25x $58,051 ($121.7M) / 50x $59,260 ($81.1M) / 100x $59,865 ($40.6M)
-    *Levels are exact leverage arithmetic. The $ per tier is OI $2,027.9M x the weights above, i.e. an assumed 20% of open interest across these four tiers (the rest assumed cross-margin or lower leverage) — not observed liquidation data. A tier is tagged as overlapping a level when it sits within 0.5% of it.*
-*   **Long/Short account ratio (4H):** 2.67 [OKX]
+*   **Upper Shorts:** 10x $66,643 ($163.2M) / 25x $63,008 ($122.4M) / 50x $61,797 ($81.6M) / 100x $61,191 ($40.8M)
+*   **Lower Longs:** 10x $54,526 ($163.2M) / 25x $58,161 ($122.4M) / 50x $59,373 ($81.6M) / 100x $59,979 ($40.8M)
+    *Levels are exact leverage arithmetic. The $ per tier is OI $2,039.7M x the weights above, i.e. an assumed 20% of open interest across these four tiers (the rest assumed cross-margin or lower leverage) — not observed liquidation data. A tier is tagged as overlapping a level when it sits within 0.5% of it.*
+*   **Long/Short account ratio (4H):** 2.60 [OKX]
 
 ## 3. THE TRUTH (Order Flow)
-*   **Price Change (closed 1H [BIN]):** 1H: +1.40% | 4H: +1.52% | 24H: -0.32%
-*   **CVD (Spot [BIN] / Perp [OKX-RUBIK]):** 1H: 955.9 / 850.7 | 4H: 1,030.5 / 465.9 | 24H: 1,111.3 / -1,705.5
-*   **Open Interest:** 33,535 BTC [OKX] | 4H Change: 0.46% | 24H Change: 4.06%
+*   **Price Change (closed 1H [BIN]):** 1H: +0.56% | 4H: +1.60% | 24H: +0.21%
+*   **CVD (Spot [BIN] / Perp [OKX-RUBIK]):** 1H: 280.4 / 551.2 | 4H: 1,346.0 / 1,219.8 | 24H: 1,300.6 / -1,101.8
+*   **Open Interest:** 33,667 BTC [OKX] | 4H Change: 0.79% | 24H Change: 4.01%
 *   **Derivatives source:** [OKX fallback] Binance Futures answers HTTP 451 and Bybit HTTP 403 from this host. OI, funding and L/S are OKX's BTC-USDT swap; the funding percentile uses its last 100 readings (~33 days), not 90.
-*   **Funding:** 0.0025% per 8H [OKX] | percentile (100 pts): 32
-*   **ATR 1H:** 588 (Rail B stop distance = 1.5 x this = 882)
+*   **Funding:** 0.0028% per 8H [OKX] | percentile (100 pts): 34
+*   **ATR 1H:** 576 (Rail B stop distance = 1.5 x this = 864)
 
 ## 4. THE TRIGGER
 *   **Sweep Status:** NONE (no closed 1H bar beyond a level that closed back inside)
 
 ## 5. MACRO VETO INPUTS
 *   **ETF Net Flow:** 1D: $-13.5M (30 Nov 2026, settled) | 5D: $-1,656.6M
-*   **Funding percentile:** 32 of the last 100 readings (~33 days, OKX)
-*   **Macro Weather (Veto Summary, never a trigger):** HEADWIND (Price -15.5% vs 200D SMA · 5D ETF -1,656.6M · Funding pctile 32)
+*   **Funding percentile:** 34 of the last 100 readings (~33 days, OKX)
+*   **Macro Weather (Veto Summary, never a trigger):** HEADWIND (Price -15.3% vs 200D SMA · 5D ETF -1,656.6M · Funding pctile 34)
 
 ## 6. PROJECT F — SLEEVE #1 (4H Rolling VWAP Shield · 80% Weight)
 *   **Strategy:** `tier1_5_vwap_shield` (Spot BTC/USDT, zero leverage, 4H closed bars)
-*   **Last Closed 4H Bar:** 2026-11-30 20:00Z -> 2026-12-01 00:00Z / 2026-12-01 08:00 SGT (999 closed 4H bars)
-*   **Indicators:** Close $59,612.76 | 120D EMA Shield $72,548.71 | 15D Rolling VWAP (90b) $60,873.33 (12b Slope -886.68) | Band +/-0.50 ATR: $60,319.72 to $61,426.95 | 4H ATR(14) $1,107.23
+*   **Last Closed 4H Bar:** 2026-12-01 00:00Z -> 2026-12-01 04:00Z / 2026-12-01 12:00 SGT (999 closed 4H bars)
+*   **Indicators:** Close $60,567.19 | 120D EMA Shield $72,334.89 | 15D Rolling VWAP (90b) $60,818.63 (12b Slope -863.84) | Band +/-0.50 ATR: $60,255.94 to $61,381.33 | 4H ATR(14) $1,125.38
 *   **Checks:** [FAIL] Close > 120D EMA | [FAIL] Close > Upper Buffer | [FAIL] 12b VWAP Slope > 0 | [TRIGGERED] Exit Rule
-*   **Readiness Radar:** 0/3 Buy Gates Passed | vs 120D EMA: -17.83% | vs Upper Buffer: -2.95% | Clear-Both Hurdle: $72,548.71 (+21.70% needed)
-*   **Signal & Simulated State:** raw_signal = -1 | Sim Prior Pos = USDT -> Action: HOLD USDT | Reference 3.0x ATR Stop: $56,291.08
-*   **Transition Memory:** Last Flip: SELL @ $80,928.00 on 2026-10-15 04:00Z (46.8d / 280 bars ago) | Window BTC Exposure: 35.9%
+*   **Readiness Radar:** 0/3 Buy Gates Passed | vs 120D EMA: -16.27% | vs Upper Buffer: -1.33% | Clear-Both Hurdle: $72,334.89 (+19.43% needed)
+*   **Signal & Simulated State:** raw_signal = -1 | Sim Prior Pos = USDT -> Action: HOLD USDT | Reference 3.0x ATR Stop: $57,191.05
+*   **Transition Memory:** Last Flip: SELL @ $80,928.00 on 2026-10-15 04:00Z (47.0d / 281 bars ago) | Window BTC Exposure: 35.9%
 *   **Action by Actual Account State:** If currently FLAT (USDT): HOLD USDT (wait for BUY +1) | If currently LONG (BTC): SELL BTC at next bar open
 
 ## 7. PROJECT F — SLEEVE #2 (1D TTM Volatility Squeeze · 20% Weight)

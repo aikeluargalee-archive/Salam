@@ -12,9 +12,9 @@
  "deriv_src": "OKX",
  "price_src": "TICKER",
  "spot_check": {
-  "bin_price": 60469.81,
-  "okx_price": 60469.6,
-  "spread_pct": 0.0003,
+  "bin_price": 60584.86,
+  "okx_price": 60582.3,
+  "spread_pct": 0.0042,
   "ok": true
  },
  "oi_src": "OKX",
@@ -22,7 +22,7 @@
  "fund_src": "OKX",
  "fund_hist_src": "OKX",
  "lsr_src": "OKX",
- "price": 60469.81,
+ "price": 60584.86,
  "atr1d": 2867.934812319276,
  "sma200": 71561.45174999996,
  "vp30": {
@@ -288,9 +288,9 @@
   "bars": 7
  },
  "vp4h": {
-  "poc": 59076.37525,
-  "val": 59039.90933333334,
-  "vah": 60717.3415,
+  "poc": 60170.352750000005,
+  "val": 59404.5685,
+  "vah": 62248.91,
   "hist": [
    0.0,
    0.0,
@@ -323,7 +323,7 @@
    1889.40149,
    4057.94586,
    0.0,
-   6852.97215,
+   12240.618149999998,
    3078.48343,
    0.0,
    0.0,
@@ -333,7 +333,7 @@
    4938.93737,
    2747.84164,
    0.0,
-   4078.94527,
+   0.0,
    0.0,
    0.0,
    0.0,
@@ -415,18 +415,18 @@
    62139.51225,
    62212.444083333336
   ],
-  "peak": 10263.48547,
+  "peak": 12240.618149999998,
   "bars": 30
  },
  "hvn7": {
   "above": null,
   "below": 59403.50525
  },
- "atr1h": 587.9927675331297,
+ "atr1h": 576.0033064640394,
  "px_chg": {
-  "1h": 1.400076703616615,
-  "4h": 1.5155598636707346,
-  "24h": -0.3151632031319629
+  "1h": 0.5613900397266613,
+  "4h": 1.6010498423491892,
+  "24h": 0.21440291897711905
  },
  "macro_res": [
   {
@@ -436,7 +436,7 @@
    "touches": 2,
    "liq": [
     "Shorts",
-    40.55733098945931,
+    40.79400061463318,
     100
    ]
   },
@@ -454,7 +454,7 @@
    "touches": 2,
    "liq": [
     "Shorts",
-    121.67199296837792,
+    122.38200184389952,
     25
    ]
   }
@@ -495,7 +495,7 @@
   ],
   "liq": [
    "Longs",
-   81.11466197891862,
+   81.58800122926635,
    50
   ]
  },
@@ -510,7 +510,7 @@
   ],
   "liq": [
    "Shorts",
-   121.67199296837792,
+   122.38200184389952,
    25
   ]
  },
@@ -521,7 +521,7 @@
   "center": 60663.585,
   "liq": [
    "Shorts",
-   40.55733098945931,
+   40.79400061463318,
    100
   ]
  },
@@ -557,7 +557,7 @@
    ],
    "liq": [
     "Longs",
-    81.11466197891862,
+    81.58800122926635,
     50
    ]
   },
@@ -590,7 +590,7 @@
    ],
    "liq": [
     "Shorts",
-    121.67199296837792,
+    122.38200184389952,
     25
    ]
   },
@@ -769,25 +769,25 @@
   "at": null
  },
  "cvd_spot": {
-  "1h": 955.9143300000001,
-  "4h": 1030.4523900000002,
-  "24h": 1111.2676599999998
+  "1h": 280.38543000000004,
+  "4h": 1345.95378,
+  "24h": 1300.6402199999998
  },
  "cvd_perp": {
-  "1h": 850.7471999999998,
-  "4h": 465.8685999999998,
-  "24h": -1705.4837999999982
+  "1h": 551.2366999999995,
+  "4h": 1219.7799999999988,
+  "24h": -1101.8260999999984
  },
  "perp_src": "OKX-RUBIK",
  "spot_cvd_ok": true,
  "perp_cvd_ok": true,
  "perp_dump": null,
- "oi_btc": 33535.18970000014,
- "oi_4h_chg": 0.4649660164086411,
- "oi_24h_chg": 4.056169960950995,
- "funding": 0.00251721036137,
- "funding_pct90": 32.0,
- "ls_ratio": 2.666200082338411,
+ "oi_btc": 33666.827500000145,
+ "oi_4h_chg": 0.7872169033340981,
+ "oi_24h_chg": 4.006781515101343,
+ "funding": 0.0028488460198,
+ "funding_pct90": 34.0,
+ "ls_ratio": 2.595972133247918,
  "etf": {
   "latest_date": "30 Nov 2026",
   "one_day_m": -13.5,
@@ -798,49 +798,49 @@
   "five_day_days": 5,
   "twenty_day_m": -5793.599999999999
  },
- "oi_usd_m": 2027.8665494729655,
+ "oi_usd_m": 2039.7000307316587,
  "liq_upper": [
   {
    "lev": 10,
-   "price": 66516.791,
-   "usd_m": 162.22932395783724
+   "price": 66643.346,
+   "usd_m": 163.1760024585327
   },
   {
    "lev": 25,
-   "price": 62888.602399999996,
-   "usd_m": 121.67199296837792
+   "price": 63008.254400000005,
+   "usd_m": 122.38200184389952
   },
   {
    "lev": 50,
-   "price": 61679.2062,
-   "usd_m": 81.11466197891862
+   "price": 61796.5572,
+   "usd_m": 81.58800122926635
   },
   {
    "lev": 100,
-   "price": 61074.5081,
-   "usd_m": 40.55733098945931
+   "price": 61190.7086,
+   "usd_m": 40.79400061463318
   }
  ],
  "liq_lower": [
   {
    "lev": 10,
-   "price": 54422.829,
-   "usd_m": 162.22932395783724
+   "price": 54526.374,
+   "usd_m": 163.1760024585327
   },
   {
    "lev": 25,
-   "price": 58051.0176,
-   "usd_m": 121.67199296837792
+   "price": 58161.465599999996,
+   "usd_m": 122.38200184389952
   },
   {
    "lev": 50,
-   "price": 59260.413799999995,
-   "usd_m": 81.11466197891862
+   "price": 59373.1628,
+   "usd_m": 81.58800122926635
   },
   {
    "lev": 100,
-   "price": 59865.111899999996,
-   "usd_m": 40.55733098945931
+   "price": 59979.0114,
+   "usd_m": 40.79400061463318
   }
  ],
  "sleeve1": {
@@ -850,34 +850,34 @@
   "weight_pct": 80,
   "bars_analyzed": 999,
   "last_closed_bar": {
-   "open_utc": "2026-11-30 20:00Z",
-   "close_utc": "2026-12-01 00:00Z",
-   "close_sgt": "2026-12-01 08:00 SGT"
+   "open_utc": "2026-12-01 00:00Z",
+   "close_utc": "2026-12-01 04:00Z",
+   "close_sgt": "2026-12-01 12:00 SGT"
   },
   "indicators": {
-   "close_price": 59612.76,
-   "macro_120d_ema": 72548.70543314781,
-   "rolling_15d_vwap": 60873.33143089444,
-   "vwap_slope_12bar": -886.6764265083548,
-   "atr_14": 1107.2276353141622,
-   "upper_buffer_price": 61426.94524855152,
-   "lower_buffer_price": 60319.71761323736
+   "close_price": 60567.19,
+   "macro_120d_ema": 72334.88815326107,
+   "rolling_15d_vwap": 60818.63438382703,
+   "vwap_slope_12bar": -863.8380388457881,
+   "atr_14": 1125.3813756488646,
+   "upper_buffer_price": 61381.32507165147,
+   "lower_buffer_price": 60255.9436960026
   },
   "conditions": {
    "above_macro_shield": false,
    "above_upper_buffer": false,
-   "below_lower_buffer": true,
+   "below_lower_buffer": false,
    "vwap_slope_positive": false,
    "exit_triggered": true
   },
   "readiness": {
    "gates_passed": 0,
    "gates_total": 3,
-   "shield_dist_pct": -17.83,
-   "upper_buf_dist_pct": -2.95,
-   "lower_buf_dist_pct": -1.17,
-   "price_hurdle": 72548.71,
-   "rally_to_hurdle_pct": 21.7
+   "shield_dist_pct": -16.27,
+   "upper_buf_dist_pct": -1.33,
+   "lower_buf_dist_pct": 0.52,
+   "price_hurdle": 72334.89,
+   "rally_to_hurdle_pct": 19.43
   },
   "state": {
    "raw_signal": -1,
@@ -889,13 +889,13 @@
     "type": "SELL",
     "time_utc": "2026-10-15 04:00Z",
     "price": 80928.0,
-    "bars_ago": 280,
-    "days_ago": 46.8
+    "bars_ago": 281,
+    "days_ago": 47.0
    },
    "exposure_pct": 35.9,
    "if_flat": "HOLD USDT (wait for BUY +1)",
    "if_long": "SELL BTC at next bar open",
-   "reference_3x_atr_sl": 56291.07709405752
+   "reference_3x_atr_sl": 57191.04587305341
   }
  },
  "sleeve2": {
@@ -962,29 +962,29 @@
  "macro_weather": {
   "regime": "HEADWIND",
   "above_sma200": false,
-  "sma200_dist_pct": -15.5,
+  "sma200_dist_pct": -15.34,
   "etf_5d_m": -1656.6,
   "etf_1d_m": -13.5,
-  "funding_pct90": 32.0,
+  "funding_pct90": 34.0,
   "crowded_long": false,
-  "summary": "Price -15.5% vs 200D SMA \u00b7 5D ETF -1,656.6M \u00b7 Funding pctile 32"
+  "summary": "Price -15.3% vs 200D SMA \u00b7 5D ETF -1,656.6M \u00b7 Funding pctile 34"
  },
  "rail_b_sizing": {
   "ref_entry": 59604.59,
   "ref_source": "Tactical Floor High",
-  "atr1h": 587.99,
-  "stop_dist": 881.99,
-  "stop_price": 58722.6,
-  "stop_pct": 1.48,
-  "implied_port_pct": 50.68,
+  "atr1h": 576.0,
+  "stop_dist": 864.0,
+  "stop_price": 58740.58,
+  "stop_pct": 1.45,
+  "implied_port_pct": 51.74,
   "cap_port_pct_50_50": 15.0,
   "cap_port_pct_100_usdt": 30.0,
-  "required_usdt_share_pct": 168.9,
+  "required_usdt_share_pct": 172.5,
   "vetoed_at_50_50": true,
   "vetoed_at_100_usdt": true
  },
- "generated_at_utc": "2026-12-01T03:37:15Z",
- "generated_at_sgt": "2026-12-01T11:37:15+08:00",
+ "generated_at_utc": "2026-12-01T04:07:15Z",
+ "generated_at_sgt": "2026-12-01T12:07:15+08:00",
  "manual": null,
  "manual_ok": false,
  "manual_at": null,
